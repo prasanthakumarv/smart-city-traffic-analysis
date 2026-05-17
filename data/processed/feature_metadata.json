@@ -1,0 +1,38 @@
+{
+  "generated_at": "20260517_150952",
+  "traffic_features": {
+    "shape": [
+      11616,
+      26
+    ],
+    "features": [
+      "hour_sin",
+      "hour_cos",
+      "day_of_week_sin",
+      "day_of_week_cos",
+      "is_weekend",
+      "is_peak",
+      "is_peak_morning",
+      "is_peak_evening",
+      "weekend_peak_interaction",
+      "junction_enc",
+      "vehicles_lag_1h",
+      "vehicles_lag_3h",
+      "vehicles_lag_6h",
+      "vehicles_lag_24h",
+      "vehicles_roll_mean_3h",
+      "vehicles_roll_std_3h",
+      "vehicles_roll_max_3h",
+      "vehicles_roll_mean_24h",
+      "vehicles_roll_std_24h",
+      "vehicles_roll_max_24h"
+    ],
+    "target": "vehicles"
+  },
+  "aqi_features": {
+    "shape": [
+      14760,
+      42
+    ]
+  }
+}

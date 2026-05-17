@@ -1,0 +1,63 @@
+{
+  "trained_at": "20260517_151002",
+  "best_model": "GradientBoosting",
+  "feature_cols": [
+    "hour_sin",
+    "hour_cos",
+    "day_of_week_sin",
+    "day_of_week_cos",
+    "is_weekend",
+    "is_peak",
+    "is_peak_morning",
+    "is_peak_evening",
+    "weekend_peak_interaction",
+    "junction_enc",
+    "vehicles_lag_1h",
+    "vehicles_lag_3h",
+    "vehicles_lag_6h",
+    "vehicles_lag_24h",
+    "vehicles_roll_mean_3h",
+    "vehicles_roll_std_3h",
+    "vehicles_roll_max_3h",
+    "vehicles_roll_mean_24h",
+    "vehicles_roll_std_24h",
+    "vehicles_roll_max_24h"
+  ],
+  "n_features": 20,
+  "train_samples": 8130,
+  "val_samples": 1743,
+  "test_samples": 1743,
+  "test_metrics": {
+    "mae": 125.6511,
+    "rmse": 195.9412,
+    "mse": 38392.9596,
+    "r2": 0.7531,
+    "mape": 43.0083
+  },
+  "all_val_metrics": {
+    "RandomForest": {
+      "mae": 179.0722,
+      "rmse": 293.4849,
+      "mse": 86133.3795,
+      "r2": 0.682,
+      "mape": 46.4419,
+      "train_time_s": 2.7835
+    },
+    "GradientBoosting": {
+      "mae": 166.3886,
+      "rmse": 281.647,
+      "mse": 79325.0577,
+      "r2": 0.7072,
+      "mape": 43.0628,
+      "train_time_s": 5.7916
+    },
+    "Ridge_Baseline": {
+      "mae": 206.8,
+      "rmse": 327.877,
+      "mse": 107503.3193,
+      "r2": 0.6031,
+      "mape": 52.9696,
+      "train_time_s": 0.0028
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "generated_at": "20260517_150950",
+  "air_quality": {
+    "raw_rows": 15300,
+    "cleaned_rows": 15000,
+    "columns": [
+      "city",
+      "date",
+      "pm2_5",
+      "pm10",
+      "no",
+      "no2",
+      "nox",
+      "nh3",
+      "co",
+      "so2",
+      "o3",
+      "benzene",
+      "toluene",
+      "xylene",
+      "aqi",
+      "aqi_bucket",
+      "year",
+      "month",
+      "day",
+      "hour",
+      "day_of_week",
+      "week_of_year",
+      "is_weekend",
+      "quarter",
+      "time_of_day"
+    ],
+    "cities": [
+      "Mumbai",
+      "Delhi",
+      "Hyderabad",
+      "Kolkata",
+      "Chennai",
+      "Ahmedabad",
+      "Bengaluru",
+      "Pune"
+    ],
+    "date_range": [
+      "2015-01-01 00:00:00",
+      "2023-12-31 00:00:00"
+    ]
+  },
+  "traffic": {
+    "raw_rows": 12000,
+    "cleaned_rows": 12000,
+    "columns": [
+      "junction",
+      "date_time",
+      "vehicles",
+      "day_of_week",
+      "hour",
+      "is_weekend",
+      "traffic_category"
+    ],
+    "junctions": [
+      "Junction_3",
+      "Junction_4",
+      "Junction_8",
+      "Junction_10",
+      "Junction_1",
+      "Junction_7",
+      "Junction_2",
+      "Junction_13",
+      "Junction_5",
+      "Junction_6",
+      "Junction_15",
+      "Junction_16",
+      "Junction_11",
+      "Junction_9",
+      "Junction_12",
+      "Junction_14"
+    ]
+  }
+}
