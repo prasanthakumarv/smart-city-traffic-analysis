@@ -12,7 +12,9 @@
 **A production-ready, full-stack data science project for urban intelligence.**  
 Analyse traffic congestion, forecast air quality, and generate AI-powered smart city recommendations — all through a modern, dark-themed Streamlit dashboard.
 
-[🚀 Live Demo](#deployment) • [📦 Installation](#installation) • [📖 Docs](#project-structure) • [🤖 ML Model](#machine-learning-model)
+[🚀 Live Demo](https://prasanthakumarv-smart-city-traffic-analysis-dashboardstre-xxxx.streamlit.app) • [📦 Installation](#installation) • [📖 Docs](#project-structure) • [🤖 ML Model](#machine-learning-model)
+
+> **Deploy your own live demo** → Follow the [Streamlit Cloud steps below](#-deployment) to get a real URL in 2 minutes.
 
 </div>
 
