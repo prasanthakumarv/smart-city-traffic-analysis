@@ -8,13 +8,12 @@
 ![Plotly](https://img.shields.io/badge/Plotly-5.18-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-2.1-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://smart-city-traffic-analysis-oxxgvyubaw55zcusxgx8xa.streamlit.app)
 
 **A production-ready, full-stack data science project for urban intelligence.**  
 Analyse traffic congestion, forecast air quality, and generate AI-powered smart city recommendations — all through a modern, dark-themed Streamlit dashboard.
 
-[🚀 Live Demo](https://prasanthakumarv-smart-city-traffic-analysis-dashboardstre-xxxx.streamlit.app) • [📦 Installation](#installation) • [📖 Docs](#project-structure) • [🤖 ML Model](#machine-learning-model)
-
-> **Deploy your own live demo** → Follow the [Streamlit Cloud steps below](#-deployment) to get a real URL in 2 minutes.
+[🚀 Live Demo](https://smart-city-traffic-analysis-oxxgvyubaw55zcusxgx8xa.streamlit.app) • [📦 Installation](#installation) • [📖 Docs](#project-structure) • [🤖 ML Model](#machine-learning-model)
 
 </div>
 
@@ -231,6 +230,8 @@ print(result)
 2. Visit [share.streamlit.io](https://share.streamlit.io)
 3. Connect repo → set main file: `dashboard/streamlit_app.py`
 4. Click **Deploy** ✅
+
+> ✅ **Live demo deployed at:** https://smart-city-traffic-analysis-oxxgvyubaw55zcusxgx8xa.streamlit.app
 
 ### Render
 1. Create a new **Web Service** on [render.com](https://render.com)
