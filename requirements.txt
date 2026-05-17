@@ -1,14 +1,14 @@
 # Smart City Traffic Intelligence & Air Quality Monitoring System
-# Streamlit Cloud compatible requirements
+# Pinned to versions with Python 3.12 pre-built wheels (Streamlit Cloud compatible)
 
-pandas==2.1.4
-numpy==1.26.2
-scikit-learn==1.3.2
-joblib==1.3.2
-matplotlib==3.8.2
-seaborn==0.13.0
-plotly==5.18.0
-streamlit==1.29.0
-requests==2.31.0
-python-dateutil==2.8.2
-pytz==2023.3.post1
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+joblib>=1.3.2
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+streamlit>=1.32.0
+pillow>=10.3.0
+python-dateutil>=2.8.2
+pytz>=2023.3
